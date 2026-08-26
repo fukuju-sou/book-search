@@ -1,8 +1,10 @@
-# Dependencies
 node_modules/
-
-# Build output
 dist/
+
+# SQLite database
+database/*.db
+database/*.db-shm
+database/*.db-wal
 
 # Environment variables
 .env
@@ -11,9 +13,7 @@ dist/
 
 # Logs
 npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
 
-# OS files
+# OS
 .DS_Store
 Thumbs.db
